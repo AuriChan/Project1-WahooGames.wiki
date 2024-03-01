@@ -13,15 +13,33 @@ This horizontal 2D game is divided in 18 stages in wich the player will have to 
 **Paula Laguna**
    - Role
 
-   - GitHub:
+   - GitHub: [AuriChan](https://github.com/AuriChan)
  
 **Laura Parras**
 
    - Role
 
-   - GitHub: 
+   - GitHub: [Kiwiipaw]( https://github.com/kiwiipaw)
 
 ## Team photo
 
 ![Captura de pantalla 2024-03-01 093629](https://github.com/AuriChan/Project1-WahooGames/assets/157851285/aa750557-6f23-41f7-843b-f13f3ca34860)
+
+## Sumary
+
+   - [General analysis](https://github.com/AuriChan/Project1-WahooGames/wiki/General-analysis)
+
+   - [Design](https://github.com/AuriChan/Project1-WahooGames/wiki/Design)
+
+   - [Usser interface](https://github.com/AuriChan/Project1-WahooGames/wiki/Usser-Interface)
+
+   - [Audio](https://github.com/AuriChan/Project1-WahooGames/wiki/Audio)
+
+   - [Art](https://github.com/AuriChan/Project1-WahooGames/wiki/Art)
+________________________________________________________________________________________________________________________________________________________
+
+
+ 
+
+
 
