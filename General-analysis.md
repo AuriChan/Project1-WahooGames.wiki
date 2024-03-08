@@ -9,10 +9,10 @@ Vampire killer belongs to the plataform action genere like most of the games fro
  The main premise of this kind of games consists in runing, walking or climbing through a series of stages wich contain enemies to fight and objects wich the player will have to collect, in most cases to complete the level and progress in the game. This type of games are usually displayed in a 2D horizontal view (The Legend of Zelda) and in the most recent games 2.5D horizontal view (New Super Mario Bros U) is also common. It is also considered an action game due to the emphasize of the reaction time needed to face the enemies and diferent bosses in the game.
 
 ![image](https://github.com/AuriChan/Project1-WahooGames/assets/157851285/bfdf480f-c4f2-4446-b9f5-043654cdc45a)
-<img src= "https://github.com/AuriChan/Project1-WahooGames/assets/157851285/54b85213-282f-4e6c-8c9f-862abf983c3e" width "100"
+<img src="https://github.com/AuriChan/Project1-WahooGames/assets/157851285/54b85213-282f-4e6c-8c9f-862abf983c3e" width="300">
 
 
-------------- The Legend of Zelda -----------------------------  New Super Mario Bros U -------------
+------------- The Legend of Zelda -----------------------  New Super Mario Bros U -------------
 
 
 ## Technical profile
